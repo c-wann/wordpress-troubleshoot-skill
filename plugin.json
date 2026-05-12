@@ -1,0 +1,15 @@
+{
+  "name": "copilot-skills",
+  "version": "1.0.0",
+  "description": "Reusable Copilot CLI skills for WordPress troubleshooting and Azure migration",
+  "skills": [
+    {
+      "name": "wordpress-bugfix",
+      "path": "./wordpress-bugfix/SKILL.md"
+    },
+    {
+      "name": "azure-migration",
+      "path": "./azure-migration/SKILL.md"
+    }
+  ]
+}
