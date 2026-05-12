@@ -1,4 +1,4 @@
-# copilot-skills
+# WordPress-Troubleshoot-Skill
 
 Reusable [GitHub Copilot CLI](https://githubnext.com/projects/copilot-cli) skills for infrastructure troubleshooting.
 
